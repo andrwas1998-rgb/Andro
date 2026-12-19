@@ -26,7 +26,7 @@ jobs:
           sed -i 's|id "org.jetbrains.kotlin.android" version ".*"|id "org.jetbrains.kotlin.android" version "1.9.20"|g' android/settings.gradle
           sed -i 's/minSdkVersion flutter.minSdkVersion/minSdkVersion 21/g' android/app/build.gradle
           sed -i 's/targetSdkVersion flutter.targetSdkVersion/targetSdkVersion 34/g' android/app/build.gradle
-          sed -i 's/android:label="andro"/android:label="Andro"/g' android/app/src/main/AndroidManifest.xml
+          sed -i 's/android:label="andro"/android:label="Eng. Andro"/g' android/app/src/main/AndroidManifest.xml
           flutter pub get
           flutter build apk --release
       - uses: actions/upload-artifact@v4
