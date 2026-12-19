@@ -19,6 +19,7 @@ jobs:
           curl -L "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800" -o assets/images/maryam.jpg
           rm -f lib/main.dart
           cp main_app.dart lib/main.dart
+          cp medicines_data.dart lib/medicines_data.dart
           sed -i 's|distributionUrl=.*|distributionUrl=https\\://services.gradle.org/distributions/gradle-8.7-all.zip|g' android/gradle/wrapper/gradle-wrapper.properties
           sed -i 's|com.android.tools.build:gradle:.*|com.android.tools.build:gradle:8.5.0|g' android/build.gradle
           sed -i 's|id "com.android.application" version ".*"|id "com.android.application" version "8.5.0"|g' android/settings.gradle
