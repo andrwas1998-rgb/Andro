@@ -14,7 +14,7 @@ jobs:
           mkdir -p assets/images
           curl -L "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800" -o assets/images/maryam.jpg
           rm -f lib/main.dart
-          cp app_code.dart lib/main.dart
+          cp main_app.dart lib/main.dart
           flutter pub get
           flutter build apk --release
       - uses: actions/upload-artifact@v4
