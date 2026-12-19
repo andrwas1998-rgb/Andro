@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:provider/provider.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'medicines_data.dart';
@@ -73,6 +74,7 @@ class AndroApp extends StatelessWidget {
     );
   }
 }
+
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
   @override
@@ -171,9 +173,9 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
+
 class AppDrawer extends StatelessWidget {
   const AppDrawer({super.key});
-
   @override
   Widget build(BuildContext context) {
     return Drawer(
@@ -245,7 +247,6 @@ class AppDrawer extends StatelessWidget {
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
-
   @override
   Widget build(BuildContext context) {
     final provider = context.watch<LocaleProvider>();
@@ -277,6 +278,7 @@ class SettingsScreen extends StatelessWidget {
     );
   }
 }
+
 class DetailsScreen extends StatelessWidget {
   final Medicine m;
   const DetailsScreen(this.m, {super.key});
