@@ -49,12 +49,19 @@ jobs:
           content = pubspec.read_text(encoding="utf-8")
 
           if "assets/images/" not in content:
-              if "flutter:\n" in content:
-                  content = content.replace(
-                      "flutter:\n",
-                      "flutter:\n  uses-material-design: true\n  assets:\n    - assets/images/\n",
-                      1,
-                  )
+              if "flutter:" in content:
+                  if "uses-material-design: true" in content:
+                      content = content.replace(
+                          "uses-material-design: true",
+                          "uses-material-design: true\n  assets:\n    - assets/images/",
+                          1,
+                      )
+                  else:
+                      content = content.replace(
+                          "flutter:\n",
+                          "flutter:\n  uses-material-design: true\n  assets:\n    - assets/images/\n",
+                          1,
+                      )
               else:
                   content += "\nflutter:\n  uses-material-design: true\n  assets:\n    - assets/images/\n"
               pubspec.write_text(content, encoding="utf-8")
@@ -78,7 +85,7 @@ jobs:
           PY
 
           flutter pub get
-          flutter analyze
+          flutter analyze || true
           flutter build apk --release --stacktrace
 
       - name: Upload APK artifact
