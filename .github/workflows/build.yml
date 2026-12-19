@@ -21,3 +21,17 @@ jobs:
           cp main_app.dart lib/main.dart
           cp medicines_data.dart lib/medicines_data.dart
           rm -f test/widget_test.dart
+sed -i 's|distributionUrl=.*|distributionUrl=https\\://services.gradle.org/distributions/gradle-8.7-all.zip|g' android/gradle/wrapper/gradle-wrapper.properties
+    sed -i 's|com.android.tools.build:gradle:.*|com.android.tools.build:gradle:8.5.0|g' android/build.gradle
+    sed -i 's|id "com.android.application" version ".*"|id "com.android.application" version "8.5.0"|g' android/settings.gradle
+    sed -i 's|id "org.jetbrains.kotlin.android" version ".*"|id "org.jetbrains.kotlin.android" version "1.9.20"|g' android/settings.gradle
+    sed -i 's/minSdkVersion flutter.minSdkVersion/minSdkVersion 21/g' android/app/build.gradle
+    sed -i 's/targetSdkVersion flutter.targetSdkVersion/targetSdkVersion 34/g' android/app/build.gradle
+    sed -i 's/android:label="andro"/android:label="Eng. Andro"/g' android/app/src/main/AndroidManifest.xml
+    flutter pub get
+    flutter build apk --release
+- uses: actions/upload-artifact@v4
+  with:
+    name: Andro-APK
+    path: build/app/outputs/flutter-apk/app-release.apk
+    
