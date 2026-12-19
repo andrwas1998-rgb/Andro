@@ -17,9 +17,9 @@ const String stMaryVerse = '«هُوَذَا مُنْذُ الآنَ جَمِي�
 
 class AppStrings {
   static const Map<String, Map<String, String>> _s = {
-    'ar': {'appName': 'Eng. Andro', 'search': 'ابحث عن دواء...', 'home': 'الرئيسية', 'settings': 'الإعدادات', 'language': 'اللغة', 'about': 'عن التطبيق', 'contact': 'تواصل معنا', 'whatsapp': 'واتساب', 'facebook': 'فيسبوك', 'usage': 'علاج إيه؟', 'dosage': 'طريقة الاستعمال', 'ask': 'استفسر واتساب', 'noRes': 'لا توجد نتائج'},
-    'en': {'appName': 'Eng. Andro', 'search': 'Search for medicine...', 'home': 'Home', 'settings': 'Settings', 'language': 'Language', 'about': 'About', 'contact': 'Contact Us', 'whatsapp': 'WhatsApp', 'facebook': 'Facebook', 'usage': 'Used for?', 'dosage': 'Dosage', 'ask': 'Ask on WhatsApp', 'noRes': 'No results'},
-    'fr': {'appName': 'Eng. Andro', 'search': 'Rechercher un médicament...', 'home': 'Accueil', 'settings': 'Paramètres', 'language': 'Langue', 'about': 'À propos', 'contact': 'Contactez-nous', 'whatsapp': 'WhatsApp', 'facebook': 'Facebook', 'usage': 'Pour quoi?', 'dosage': 'Posologie', 'ask': 'Demander sur WhatsApp', 'noRes': 'Aucun résultat'},
+    'ar': {'appName': 'Eng. Andro', 'search': 'ابحث عن دواء...', 'home': 'الرئيسية', 'settings': 'الإعدادات', 'language': 'اللغة', 'about': 'عن التطبيق', 'whatsapp': 'واتساب', 'facebook': 'فيسبوك', 'usage': 'علاج إيه؟', 'dosage': 'طريقة الاستعمال', 'ask': 'استفسر واتساب', 'noRes': 'لا توجد نتائج'},
+    'en': {'appName': 'Eng. Andro', 'search': 'Search...', 'home': 'Home', 'settings': 'Settings', 'language': 'Language', 'about': 'About', 'whatsapp': 'WhatsApp', 'facebook': 'Facebook', 'usage': 'Used for?', 'dosage': 'Dosage', 'ask': 'Ask on WhatsApp', 'noRes': 'No results'},
+    'fr': {'appName': 'Eng. Andro', 'search': 'Rechercher...', 'home': 'Accueil', 'settings': 'Paramètres', 'language': 'Langue', 'about': 'À propos', 'whatsapp': 'WhatsApp', 'facebook': 'Facebook', 'usage': 'Pour quoi?', 'dosage': 'Posologie', 'ask': 'Demander', 'noRes': 'Aucun résultat'},
   };
 
   static String t(BuildContext context, String key) {
